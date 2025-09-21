@@ -1,0 +1,3 @@
+../Core/Src/motor.c:12:19:apply_deadband_min	24	static
+../Core/Src/motor.c:22:6:MotorA_SetSpeed	32	static
+../Core/Src/motor.c:49:6:MotorB_SetSpeed	32	static

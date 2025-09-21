@@ -1,0 +1,6 @@
+../Core/Src/gyro.c:11:19:icm_write	1
+../Core/Src/gyro.c:14:19:icm_read	1
+../Core/Src/gyro.c:17:19:icm_select_bank	1
+../Core/Src/gyro.c:23:5:icm_probe	4
+../Core/Src/gyro.c:36:6:icm_wake_enable_gyro	1
+../Core/Src/gyro.c:47:19:icm_read_gyro_xyz	3

@@ -1,0 +1,5 @@
+../Core/Src/movement.c:25:5:finishCheck	24	static
+../Core/Src/movement.c:74:6:moveCarStraight	16	static
+../Core/Src/movement.c:92:6:moveCarStop	8	static
+../Core/Src/movement.c:100:6:moveCarRight	16	static
+../Core/Src/movement.c:119:6:moveCarLeft	16	static

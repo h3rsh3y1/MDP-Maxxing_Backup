@@ -1,0 +1,6 @@
+../Core/Src/gyro.c:11:19:icm_write	32	static
+../Core/Src/gyro.c:14:19:icm_read	32	static
+../Core/Src/gyro.c:17:19:icm_select_bank	24	static
+../Core/Src/gyro.c:23:5:icm_probe	24	static
+../Core/Src/gyro.c:36:6:icm_wake_enable_gyro	8	static
+../Core/Src/gyro.c:47:19:icm_read_gyro_xyz	48	static
